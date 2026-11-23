@@ -1,5 +1,10 @@
 # 更新记录 / Changelog
 
+## 2026-11-24 猫猫与归来之地配方恢复 / MaoMao and HavenFall recipe restoration
+
+- 恢复猫猫背包 120 → 240 和归来之地 20 个大背包变体的 EX。原配方 ID、传奇 66 个目标及旧升级的还原沿用。
+- Restores the MaoMao backpack upgrade from 120 to 240 and EX for 20 large HavenFall backpack variants. Existing recipe IDs, 66 Legendary targets, and restoration for existing upgrades carry over.
+
 ## 1.0.0-rc.3 穿戴热修 / Equip hotfix
 
 - 传奇行李袋和腰包的 21 对款式可以通过右键重新穿回当前栏位。原生动作直接穿戴当前物品，保留袋内物品、EX 扩容和冷藏数据。

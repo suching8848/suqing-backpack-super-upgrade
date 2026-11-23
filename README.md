@@ -1,52 +1,43 @@
 # 蘇清的背包超级升级模组 / SuQing’s Backpack Super Upgrades Mod
 
-1.0.0-rc.3 拓展传奇 EX，保留非传奇旧 EX 还原，修复行李袋与腰包原位穿戴，更新三个可选兼容子模组。
-
-1.0.0-rc.3 expands Legendary EX, retains legacy restoration, fixes same-slot equipping, and refreshes three optional compatibility mods.
-
-**2026-11-15 兼容修订**。识别返鲜冰箱容量和转移包装。与猫又岭、HavenFall、返鲜冰箱或返鲜餐盒一起使用时，请更新对应模组。组合离线回归通过，制作待实测。
-
-**November 15 compatibility revision**. Recognizes Freshness Fridge capacity and transfer wrappers. Update the matching mods when combining EX with Nekomata Ridge, HavenFall, Freshness Fridge or Lunchbox. Combined offline regression passed. In-game crafting awaits testing.
-
 [中文](#中文) · [English](#english)
 
-**1.0.0-rc.2 · Project Zomboid Build 42.21 · 单人候选版 / Single-player release candidate**
+**1.0.0-rc.3 · Project Zomboid B42.21–42.22 · 单人候选版 / Single-player release candidate**
 
-## 42.22.2 离线适配候选 / Offline compatibility candidate
+## 2026-11-24 配方修复 / Recipe update
 
-继续使用 `1.0.0-rc.2` 接口版本，沿用已有 EX 记录、独立容量和普通升级桥。候选支持 B42.21–42.22 单人。42.22.2 游戏内读档待验。
+猫猫背包专用配方和归来之地大背包超级升级已恢复。对应两个子模组为 1.0.3，主模组保持 1.0.0-rc.3。已在 B42.22.2 单人档复测恢复的升级入口。
 
-The B42.21–42.22 single-player candidate keeps the `1.0.0-rc.2` interface, existing EX records, the capacity overlay, and the ordinary-upgrade bridge. In-game reload on 42.22.2 is pending.
-
+The MaoMao backpack recipe and super upgrades for HavenFall large backpacks are available again. The two companion mods use version 1.0.3. The main mod stays at 1.0.0-rc.3. The restored entries were verified in a Build 42.22.2 single-player save.
 
 ## 中文
 
-独立的一次性背包容量翻倍扩展。保留 Mod ID `ExSuQingBackpackSuperUpgrade_4221`、版本、物品与配方；本仓库的 `mods/` 与当前开发安装包逐文件一致。它与[普通容器升级模组](https://github.com/suching8848/suqing-container-upgrade)是不同项目，可以共存并分别还原，不强制依赖普通版。
+一次性扩充受支持容器的容量。沿用 Mod ID `ExSuQingBackpackSuperUpgrade_4221` 和原配方 ID。可与普通容器升级共存，各自还原。 [普通容器升级模组](https://github.com/suching8848/suqing-container-upgrade)
 
 ### 适配和补丁必须一起核对
 
-基础包只直接支持传奇背包的 10 个颜色 ID，以及 `Base.ResidentEvilBackPack` 生化背包，共 11 个 ID。需要自行安装对应的 `LBB42` 或 `RaccoonCityB42` 来源模组；本仓库不打包它们。生化背带、箱子、车厢不在基础范围。
+新超级升级覆盖传奇背包 10 个 ID、行李袋 20 个（十色、两种位置）、腰包 22 个（含隐藏黄色、前后两位置）、挎包 11 个（含隐藏黄色）和开封刀箱 3 个。分别来自 `LBB42`、`LDB42`、`LFB42`、`LSB42`、`LKB42`、`LTWB42`。封装刀箱继续由原配方开封。已有生化背包 EX 记录可继续生效、还原。
 
 作者当前组合还使用[蘇清的僵尸毁灭工程补丁合集 / SuQing’s Project Zomboid Patches](https://github.com/suching8848/suqing-project-zomboid-patches)。**主模组不包含这些独立兼容层；使用对应组合时需要同时安装所列补丁，不能只下载主模组并期待全部扩展生效。**
 
 | 使用组合 | 需要核对的补丁 Mod ID | 作用和边界 |
 | --- | --- | --- |
 | 猫又岭 / Nekomata Ridge 的容量包装链 | `CodexNekomataEXCompat_4221` | 保留上游容量逻辑并接通已审计的 EX 包装链；未知包装链拒绝接入 |
-| 猫猫背包 EX 强化 | `CodexNekomataEXUpgrade_4221`，并启用上一项兼容补丁 | 独立扩展配方，将该背包原生业务基础 120 对应为 EX 240；不是基础包的第 12 项 |
-| HavenFall 大背包 EX、当前新增穿戴容器组合 | `Codex_SuQingWearableCompat_4221` | 另行接入 HavenFall 的 20 个基础/T1/T2/T3 背包 ID；该补丁当前还明确依赖普通容器升级和 HavenFall |
+| 猫猫背包 | `CodexNekomataEXUpgrade_4221` 1.0.3，并启用上一项兼容补丁 | 基础容量 120 → 240，支持还原 |
+| 归来之地（HavenFall）大背包 | `Codex_SuQingWearableCompat_4221` 1.0.3 | 20 个基础、T1、T2、T3 背包变体可超级升级及还原，依赖普通容器升级和 HavenFall |
 
-这些是按组合选择的补丁，不应盲目启用整个补丁集合。补丁自己的 `require`、版本检查及加载顺序仍需满足。HavenFall 原生档位升级前先解除 EX，避免新物品丢失付款权益；该约束来自独立补丁。
+这些是按组合选择的补丁，不应盲目启用整个补丁集合。补丁自己的 `require`、版本检查及加载顺序仍需满足。已有普通升级的背包须先还原，才能进行超级升级。归来之地背包在使用原作者的档位进阶配方前，须先还原已有蘇清升级。
 
 ### 安装与使用
 
 1. 正常退出游戏并保留当前进度恢复方案。
 2. 复制 `mods/ExSuQingBackpackSuperUpgrade_4221` 到用户的 `Zomboid/mods`，保留 `42` 和 `common` 结构。不要把仓库根当模组目录。
 3. 在目标单人档启用本 Mod ID，按来源模组及所选兼容补丁的 `loadModAfter` 加载。仅使用一种同 ID 安装来源。
-4. 将背包卸下，放人物主物品栏，清空物品和全部液体，进入制作分类“蘇清·超级升级”。
+4. 将容器卸下，放人物主物品栏，清空物品和全部液体，进入制作分类“蘇清·超级升级”。
 
 单次配方要求裁缝 5、针（保留）、40 干净碎布、20 皮革、20 普通线用量、4 高级鱼线用量。普通满卷线 20 用量，高级鱼线满卷 4 用量。真实扣料验收须关闭免费制作与材料绕过。
 
-升级时将未计角色特性的原生业务基础容量 B 固定为一次性目标 2B；后续取该固定目标与当前原生基础的较大值，再计算角色特性。默认传奇 49→98；生化沙盒基础为 98 时为 98→196。不会因重进、改外观或改沙盒再次连续翻倍。
+升级时将未计角色特性的原生基础容量 B 固定为一次性目标 2B，后续取该固定目标与当前原生基础的较大值，再计算角色特性。沙盒容量按各装备来源分别读取。更换行李袋高低背、腰包前后位置和缝拆传奇背包布章时，原记录和容器内容随物品转移。
 
 只叠加普通物品业务容量，保留自重、减重、液体升数、外观、耐久、挂点及原收纳限制。地面方格重量、人物和父容器限制仍有效；原生物理容量提示不一定是实际可用容量。
 
@@ -60,36 +51,36 @@ The B42.21–42.22 single-player candidate keeps the `1.0.0-rc.2` interface, exi
 
 这是候选版，不宣称所有特例或多人已验证。保留开发期的受控引擎 fixture 和原生配方测试；新的可移植检查入口见 [验证说明](docs/TESTING.md)。离线 Kahlua、模拟物品和原生解析不等于游戏内转移、贴布换外观、界面与保存重进验收。
 
-运行文件与源安装包不变。只迁移自制验证源和工具，未包含个人存档、备份、部署/回滚脚本、游戏 stdlib 或上游模组源码。人物样图及图标是本项目 AI 辅助素材，宣传图不添加人物皮肤。原装备及兼容对象的权利归各作者；未擅自指定统一开源许可。详见 [来源与素材](docs/SOURCES.md)。
+仓库内含自制验证工具与 AI 辅助制作的人物样图和图标。原装备及兼容对象的权利归各作者。 [来源与素材](docs/SOURCES.md)
 
 ## English
 
-An independent, one-time backpack capacity doubling add-on. Mod ID `ExSuQingBackpackSuperUpgrade_4221`, version, items and recipes are preserved. The `mods/` files match the current development/installable source byte for byte. This is separate from [ordinary Container Upgrades](https://github.com/suching8848/suqing-container-upgrade); they can coexist and be restored independently, and the ordinary mod is not a hard requirement.
+Doubles the base capacity of eligible containers once. This release keeps Mod ID `ExSuQingBackpackSuperUpgrade_4221` and the existing recipe IDs. Ordinary and super upgrades can coexist and be restored independently. [Ordinary Container Upgrades](https://github.com/suching8848/suqing-container-upgrade)
 
 ### Check the main mod and its companion patches together
 
-The base package directly supports 11 IDs: ten Legendary Backpack color variants and `Base.ResidentEvilBackPack`. Install the original `LBB42` or `RaccoonCityB42` equipment mod separately; neither is bundled. The Raccoon City suspenders, crates and vehicle storage are outside this base scope.
+New super upgrades cover 10 Legendary backpacks, 20 duffel bag IDs, 22 waist-pack IDs, 11 satchels, and 3 opened cases. Duffels and waist packs have position variants. The waist packs and satchels include the hidden yellow color. Their original mods are `LBB42`, `LDB42`, `LFB42`, `LSB42`, `LKB42`, and `LTWB42`. Sealed cases still use their original opening recipes. Existing Raccoon City backpack EX records still apply and can be restored.
 
 The author's current combinations also use [SuQing’s Project Zomboid Patches](https://github.com/suching8848/suqing-project-zomboid-patches). **These independent compatibility layers are not bundled with the main mod. Install the listed patches when using their matching combinations; downloading this repository alone does not provide every extension.**
 
 | Combination | Companion patch Mod ID | Purpose and limits |
 | --- | --- | --- |
 | Nekomata Ridge capacity wrapper chain | `CodexNekomataEXCompat_4221` | Preserves the upstream calculation and connects the audited EX wrapper chain; unknown chains are refused |
-| EX upgrades for the MaoMao backpack | `CodexNekomataEXUpgrade_4221`, plus the compatibility patch above | Separate extension recipe, from native business base 120 to EX 240; it is not a twelfth base-package item |
-| HavenFall large backpacks and the current added wearable-container combination | `Codex_SuQingWearableCompat_4221` | Separately connects twenty base/T1/T2/T3 HavenFall backpack IDs; this patch currently also requires ordinary Container Upgrades and HavenFall |
+| MaoMao backpack | `CodexNekomataEXUpgrade_4221` 1.0.3, plus the compatibility patch above | Upgrades base capacity from 120 to 240 and supports restoration |
+| HavenFall large backpacks | `Codex_SuQingWearableCompat_4221` 1.0.3 | Enables super upgrades and restoration for 20 base, T1, T2, and T3 variants. Requires ordinary Container Upgrades and HavenFall |
 
-Select patches for the actual combination; do not enable the whole collection indiscriminately. Their own `require`, version guards and load order still apply. Restore EX before a native HavenFall tier upgrade so that replacing the item does not lose its paid entitlement; that rule is implemented by the separate patch.
+Select patches for the actual combination; do not enable the whole collection indiscriminately. Their own `require`, version guards and load order still apply. Restore an existing ordinary upgrade before applying EX. Restore any SuQing upgrade on the bag before using the native HavenFall tier recipe.
 
 ### Installation and use
 
 1. Exit the game normally and retain a recovery option for current progress.
 2. Copy `mods/ExSuQingBackpackSuperUpgrade_4221` into your user's `Zomboid/mods`, preserving `42` and `common`. The repository root is not the installable mod directory.
 3. Enable this Mod ID in the target single-player save, respecting the original equipment and selected patches' `loadModAfter`. Keep one installation source for the ID.
-4. Unequip the backpack, place it in main inventory, empty all items and fluids, and use the “蘇清·超级升级” crafting category.
+4. Unequip the container, place it in main inventory, empty all items and fluids, and use the “SuQing Super Upgrade” crafting category.
 
 One upgrade requires Tailoring 5, a kept needle, 40 clean ripped sheets, 20 leather strips, 20 normal thread uses and 4 premium fishing line uses. A full normal spool has 20 uses; premium line has 4. Disable free crafting/material bypass when testing actual payment.
 
-At upgrade time, native business base capacity B, before character traits, establishes one fixed target 2B. Later calculations take the larger of that saved target and the current native base, then apply traits. Default Legendary 49→98; a Raccoon sandbox base of 98 gives 98→196. Reloading, changing appearance or changing sandbox values does not repeatedly double it.
+At upgrade time, the equipment mod's native base capacity B establishes a fixed target of 2B. Later calculations take the larger of that saved target and the current native base, then apply character traits. Duffel and waist-pack position changes and Legendary Backpack patch changes carry the original record and contents across the replacement.
 
 Only ordinary-item business capacity is overlaid. Item weight, weight reduction, fluid liters, appearance, condition, attachments and storage filters remain. Ground-square, character and parent-container limits still apply; the native physical-capacity tooltip may differ from usable capacity.
 
@@ -103,7 +94,7 @@ After saving and exiting normally, disabling removes the EX capacity effect whil
 
 This is a release candidate, without a claim of full edge-case or multiplayer validation. Controlled engine fixtures and native recipe tests from development are retained; see [Testing](docs/TESTING.md) for the portable entry point. Offline Kahlua, mock items and native parsing do not replace in-game transfer, patch/appearance conversion, UI and save/reload checks.
 
-Runtime files are preserved. Only authored validation sources and useful tools were migrated; no personal saves, backups, deployment/rollback scripts, game stdlib or upstream mod source is included. The character sample and icons are AI-assisted project assets; promotional artwork does not add a character skin. Original equipment and compatibility targets belong to their authors; no blanket open-source license has been assigned. See [Sources and assets](docs/SOURCES.md).
+The repository includes authored validation tools and AI-assisted character sample art and icons. Original equipment and compatibility targets belong to their authors. [Sources and assets](docs/SOURCES.md)
 
 ## 相关项目与配置快照
 

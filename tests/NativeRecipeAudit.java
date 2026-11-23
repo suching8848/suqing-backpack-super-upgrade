@@ -19,7 +19,7 @@ public class NativeRecipeAudit {
     }
     static Set<String> legendaryTargets() {
         Set<String> result = new HashSet<>();
-        for (String color : List.of("Grey", "Black", "Blue", "Brown", "Green", "Orange", "Pink", "Purple", "Red", "White", "Yellow")) {
+        for (String color : Arrays.asList("Grey", "Black", "Blue", "Brown", "Green", "Orange", "Pink", "Purple", "Red", "White", "Yellow")) {
             result.add("LF.Bag_FannypackFront_Legendary_" + color);
             result.add("LF.Bag_FannypackBack_Legendary_" + color);
             result.add("LS.Bag_LegendarySatchel_" + color);

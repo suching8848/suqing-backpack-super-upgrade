@@ -8,10 +8,10 @@ B42.21–42.22 单人候选 / Single-player candidate
 
 【适配范围】
 传奇背包 10 款、行李袋 20 个位置／颜色变体、腰包 22 个位置／颜色变体、挎包 11 款和开封刀箱 3 款，共 66 个 ID。每个物品需要它所属的装备模组。封装刀箱仍按原配方开封。
-已有非传奇 EX 记录仍可生效和还原。猫猫背包和 HavenFall 需要匹配 rc.3 的兼容补丁。
+安装 1.0.3 对应补丁后，猫猫背包（120 → 240）和归来之地 20 款大背包也可超级升级及还原。已有生化背包 EX 记录仍可生效及还原。
 
 【升级】
-制作菜单“蘇清·超级升级”分类，使用“传奇容器超级升级（原生基础容量×2）”配方。
+制作菜单“蘇清·超级升级”分类，使用“容器超级升级（原生基础容量×2）”配方。猫猫背包使用同分类中的专用配方。
 卸下容器、不要拿在手上、放在人物主物品栏，清空内部物品和所有液体。
 需要裁缝5级、针、40干净碎布、20皮革条、20普通线用量、4高级鱼线用量。
 针保留；一满卷普通线20用量，一满卷高级鱼线4用量。
@@ -35,7 +35,7 @@ Debug仅用于生成物品和设技能；真实扣料测试必须关闭免费制
 真实付过完整材料时返20碎布、10皮革、10普通线用量、2高级鱼线用量。
 线按用量返，不是一整卷；免费制作没有真实付款，不产生返料。
 重复还原不重复返料；失败会尝试恢复原材料实例、用量和超级强化状态，异常写日志。
-普通强化与超级强化有各自独立账本，已有普通升级的传奇容器先还原普通升级。
+普通强化与超级强化有各自独立账本，已有普通升级的容器须先还原普通升级。归来之地背包采用原作者进阶配方前，须先还原已有蘇清升级。
 
 正常保存退出游戏后停用本模组，再启动时超级强化容量效果消失，物理容量没有被超级强化永久写大。
 超级强化记录仍保留在原物品上，重新启用后恢复同一次超级强化，不再扣料或连续翻倍。
@@ -60,4 +60,4 @@ Install the original Legendary equipment mods for the 66 supported IDs. The craf
 
 Empty and unequip the container and place it in main inventory. The recipe requires Tailoring 5, a kept needle, 40 clean ripped sheets, 20 leather strips, 20 thread uses and 4 premium fishing line uses. Restoration returns 50% of the actual payment. Position changes and Legendary Backpack patch changes preserve the record and contents.
 
-Existing non-Legendary records remain effective and restorable. MaoMao and HavenFall records require the matching rc.3 compatibility patches. The game itself still needs single-player acceptance testing.
+The matching 1.0.3 companion patches enable super upgrades and restoration for the MaoMao backpack (120 to 240) and 20 HavenFall large-backpack variants. Existing Raccoon City backpack EX records remain effective and restorable. Restore any ordinary upgrade before applying EX. The game itself still needs single-player acceptance testing.

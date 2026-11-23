@@ -8,4 +8,4 @@ poster=poster-character-sample.png
 versionMin=42.21
 versionMax=42.22
 loadModAfter=SuQingContainerUpgrade_4221,SuQingContainerUpgradeAuto_4221,RaccoonCityB42,LBB42,LDB42,LFB42,LSB42,LKB42,LTWB42,Legendary Backpacks - Texture Addon,CleanUI,Neat_Crafting,Codex_InventoryTransferPerformance_4221
-description=B42.21–42.22 单人。传奇背包、行李袋、腰包、挎包和开封刀箱共66个容器ID可将原生基础容量翻倍一次。制作前卸下并清空容器，旧有非传奇超级升级仍可使用及返料还原。
+description=B42.21–42.22 单人。传奇背包、行李袋、腰包、挎包和开封刀箱共66个容器ID可将原生基础容量翻倍一次。制作前卸下并清空容器，安装对应补丁后可升级猫猫背包和归来之地大背包。已有超级升级可返料还原。
