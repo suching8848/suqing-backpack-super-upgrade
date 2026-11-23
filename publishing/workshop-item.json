@@ -8,14 +8,14 @@
   "visibility": "public",
   "visibility_value": 0,
   "mod_versions": {
+    "Codex_SuQingWearableCompat_4221": "1.0.3",
     "CodexNekomataEXCompat_4221": "1.0.2",
-    "CodexNekomataEXUpgrade_4221": "1.0.2",
-    "Codex_SuQingWearableCompat_4221": "1.0.2",
+    "CodexNekomataEXUpgrade_4221": "1.0.3",
     "ExSuQingBackpackSuperUpgrade_4221": "1.0.0-rc.3"
   },
-  "verified_at_bjt": "2026-11-18T03:01:03.677538+08:00",
-  "content_tree_sha256": "c813650749c2da2a33085ca3cc155be0c10f9ca3972480801d5480d0967d0d16",
-  "content_bytes": 3693660,
+  "verified_at_bjt": "2026-11-24T06:52:25.804879+08:00",
+  "content_tree_sha256": "ca7390994da770382605612f2cd3d7d27b5c0f159212b1749d2fc6f00fe878af",
+  "content_bytes": 3695880,
   "content_file_count": 37,
   "tags": "Build 42,Items,Clothing/Armor,Balance,QOL",
   "actual_workshop_children": [],
@@ -24,11 +24,14 @@
   "mod_id": "ExSuQingBackpackSuperUpgrade_4221",
   "publishedfileid": "3832223700",
   "github_repository": "https://github.com/suching8848/suqing-backpack-super-upgrade",
-  "recorded_at_bjt": "2026-11-18T03:01:03.677538+08:00",
+  "recorded_at_bjt": "2026-11-24T06:52:49.141203+08:00",
   "public": true,
   "state": "uploaded_verified_public",
   "uploaded": true,
   "upload_acknowledged": true,
   "native_readback_verified": true,
-  "uploaded_verified_private": false
+  "uploaded_verified_private": false,
+  "public_query_verified": true,
+  "public_workshop_updated_at_bjt": "2026-11-24T06:52:19+08:00",
+  "public_content_file_handle": "9065746346032194731"
 }
