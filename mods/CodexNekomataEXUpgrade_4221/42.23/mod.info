@@ -1,0 +1,9 @@
+name=蘇清的猫猫背包超级升级扩展 / SuQing's MaoMao Backpack EX Extension
+id=CodexNekomataEXUpgrade_4221
+author=SuQing / local extension
+modversion=1.0.4
+require=\CodexNekomataEXCompat_4221,Nekomata Ridge,ExSuQingBackpackSuperUpgrade_4221
+loadModAfter=CodexNekomataEXCompat_4221,Nekomata Ridge,ExSuQingBackpackSuperUpgrade_4221
+description=B42.23.0 单人。配合超级升级 1.0.0-rc.3 / 1.0.0-rc.4，猫猫背包基础容量可从 120 升至 240。还原返还 50% 实付材料。 / B42.23.0 single-player. With Backpack EX 1.0.0-rc.3 / 1.0.0-rc.4, the MaoMao backpack can upgrade from 120 to 240 base capacity. Restoration refunds 50% of paid materials.
+versionMin=42.23.0
+versionMax=42.23.0

@@ -1,0 +1,162 @@
+{
+  "CodexNekomataEXCompat_4221": {
+    "folder": "mods/CodexNekomataEXCompat_4221/42.23",
+    "files": {
+      "mod.info": {
+        "sha256": "5b6a8b5375a42a8857142834d9a492f2f527a99eb8417d4d3dd25884efab3c55",
+        "bytes": 588
+      },
+      "media/lua/shared/CodexNekomataEXCompat4221/Compat.lua": {
+        "sha256": "e85cdba54b502f01a2e76c186c5383783375e869721791494d304c45195438f5",
+        "bytes": 10003
+      }
+    }
+  },
+  "CodexNekomataEXUpgrade_4221": {
+    "folder": "mods/CodexNekomataEXUpgrade_4221/42.23",
+    "files": {
+      "mod.info": {
+        "sha256": "244de9a4f2bb9a84c33466ae569fea8158b22035c9f368f9ce448861cc00ef0b",
+        "bytes": 716
+      },
+      "media/scripts/CodexNekomataEXUpgrade.txt": {
+        "sha256": "b91e062b6a242e3fdca4692ae3440333364ba3aba9d700fcde3197bec7da68f1",
+        "bytes": 1403
+      },
+      "media/lua/shared/CodexNekomataEXUpgrade4221/Upgrade.lua": {
+        "sha256": "b971d1d85bd3799233cd635fcd7b93f709eaa5491ee8af8c579fc471dcd4ed5b",
+        "bytes": 3186
+      },
+      "media/lua/shared/Translate/CN/Recipes.json": {
+        "sha256": "e5e642e56b4a9f5bfa790f784c3c12d6d23f907ef0a3e8e5dfe16691e8ff194e",
+        "bytes": 148
+      },
+      "media/lua/shared/Translate/EN/Recipes.json": {
+        "sha256": "b449add5da3f8d6677d8eb61f42ec84f877905bb41515601aa1afcb543bfff6b",
+        "bytes": 155
+      }
+    }
+  },
+  "Codex_SuQingWearableCompat_4221": {
+    "folder": "mods/Codex_SuQingWearableCompat_4221/42.23",
+    "files": {
+      "mod.info": {
+        "sha256": "17deadd64ca5137ae4f767d00d241d678f4f7a84470a597f6dedae0dc6b2165e",
+        "bytes": 900
+      },
+      "media/lua/client/Codex_SuQingHavenFallEX.lua": {
+        "sha256": "d7cfdeb5c51239024d06e47294075f369263ef93a76a84072847f49df3d8692e",
+        "bytes": 13304
+      },
+      "media/lua/client/Codex_SuQingWearableCompat.lua": {
+        "sha256": "3a17a0e611db59e9f84522f4dc74262d97af4286c3f77a6ecd366fa386be2204",
+        "bytes": 5160
+      }
+    }
+  },
+  "ExSuQingBackpackSuperUpgrade_4221": {
+    "folder": "mods/ExSuQingBackpackSuperUpgrade_4221/42.23",
+    "files": {
+      "icon.png": {
+        "sha256": "2a82146fcab5f12d9efc971e0f5468102f36bbf4ecd657d210b15579d31e84c2",
+        "bytes": 143565
+      },
+      "mod.info": {
+        "sha256": "28666f292537d15224043404659aa6bddf3e8fe9392607f3b36bcbb6d7d343a4",
+        "bytes": 743
+      },
+      "poster-character-sample.png": {
+        "sha256": "31fb8f307f248082f4d36224f6e1f6a7c5a6f14f80af6ea7ca6020b4ba3212f3",
+        "bytes": 3324422
+      },
+      "poster.png": {
+        "sha256": "7fcd78208fa9f91ab5d5823a02e7337c86d1327a105bdc10c8341c1665eef6c5",
+        "bytes": 82872
+      },
+      "media/scripts/ExSuQingBackpackSuperUpgrade.txt": {
+        "sha256": "ff6ed555a13d1186de803f684530920999daa9dbf5593a0e5a7617635824fc7e",
+        "bytes": 5802
+      },
+      "media/textures/Item_ExSuQingRestore.png": {
+        "sha256": "0c0b592969ab63da40f3f4805a934ab815aac2c7dc49d1430149e1aa214fd55e",
+        "bytes": 10173
+      },
+      "media/textures/Item_ExSuQingSuperUpgrade.png": {
+        "sha256": "dbe6dc494cefb98cf24f45db9cdabfa1af97d6919e779c28dcfccad234f2134a",
+        "bytes": 8795
+      },
+      "media/ui/CategoryIcon/ExSuQing.png": {
+        "sha256": "dbe6dc494cefb98cf24f45db9cdabfa1af97d6919e779c28dcfccad234f2134a",
+        "bytes": 8795
+      },
+      "media/lua/client/ExSuQingBackpackSuperUpgrade_BagCheck.lua": {
+        "sha256": "c8856cc2811e4e43a38b4473959da6006aa8efd9a78d1922e3c6036ce8c935a9",
+        "bytes": 7057
+      },
+      "media/lua/client/ExSuQingBackpackSuperUpgrade_Bootstrap.lua": {
+        "sha256": "f4457400fb53d6b1b4add5e558ab65d2ef954df515c05c8aaa7b12d7dcf7ed0d",
+        "bytes": 1392
+      },
+      "media/lua/client/ExSuQingBackpackSuperUpgrade_Crafting.lua": {
+        "sha256": "3dbb33e71199373c13f55b0df7e4ed2b2f95c2463baa99e33ed44078b1b4ab84",
+        "bytes": 11383
+      },
+      "media/lua/client/ExSuQingBackpackSuperUpgrade_Tooltip.lua": {
+        "sha256": "9233ff63cbde11272360bd27c6da7113f4a7ae853631dedc7adf949b30040b0a",
+        "bytes": 2130
+      },
+      "media/lua/shared/ExSuQingBackpackSuperUpgrade/Capacity.lua": {
+        "sha256": "8c46d6d4eb0d218b08a0e633daa91677753453ba1ec56bcddff31959ab9e5bb3",
+        "bytes": 10200
+      },
+      "media/lua/shared/ExSuQingBackpackSuperUpgrade/Conversions.lua": {
+        "sha256": "fd4f115c5529db7ed7f206d46d3cc04f6503bbd4d91d4d72bd7f2c678e4a4a04",
+        "bytes": 19249
+      },
+      "media/lua/shared/ExSuQingBackpackSuperUpgrade/Core.lua": {
+        "sha256": "2e22abfc8f0a4bca25c1d020bb37e14735bd5caffa275e61a3bfb03312ac422c",
+        "bytes": 14404
+      },
+      "media/lua/shared/ExSuQingBackpackSuperUpgrade/Refund.lua": {
+        "sha256": "5996ba43cb97ee24523b13908bc9c8018e65867ed9e871c5892ee4b36e80105e",
+        "bytes": 9943
+      },
+      "media/lua/shared/Translate/CH/IG_UI.json": {
+        "sha256": "600e6802fabfa103136b9c6598f52b1ae50ef1c780c202482e0c0c866b9916da",
+        "bytes": 68
+      },
+      "media/lua/shared/Translate/CH/Recipes.json": {
+        "sha256": "2d2ff441d964a9a05e59f669c0cd32c2f7f7ba5da6a3a6fd21c5122d8446277b",
+        "bytes": 163
+      },
+      "media/lua/shared/Translate/CH/Tooltip.json": {
+        "sha256": "22cf40c36b283224ec59bafa1517a7d3b37ed1deb706c8ded6aceeb0d725777d",
+        "bytes": 247
+      },
+      "media/lua/shared/Translate/CN/IG_UI.json": {
+        "sha256": "9ef26a5fed6e5c708f86823f45500ea18da1f385103db91a1bd10347fa51ba80",
+        "bytes": 1550
+      },
+      "media/lua/shared/Translate/CN/Recipes.json": {
+        "sha256": "a5de7edaff978a46d8bca2bbe62592f4b269171e52a65717ed76bef1d6315f17",
+        "bytes": 163
+      },
+      "media/lua/shared/Translate/CN/Tooltip.json": {
+        "sha256": "22cf40c36b283224ec59bafa1517a7d3b37ed1deb706c8ded6aceeb0d725777d",
+        "bytes": 247
+      },
+      "media/lua/shared/Translate/EN/IG_UI.json": {
+        "sha256": "99fae2d9926f8f5eab64590e001b5a5a1122f44d68fc4338335855a7234d4e65",
+        "bytes": 1664
+      },
+      "media/lua/shared/Translate/EN/Recipes.json": {
+        "sha256": "f0eed21b18f7ba5a57386756ff2a374ffbb75ad0323331d8ee92dcd5ea1e2e7a",
+        "bytes": 177
+      },
+      "media/lua/shared/Translate/EN/Tooltip.json": {
+        "sha256": "08ab49872669d372282e20c332b3932a5d0035bf6803be768757d788b61e9f88",
+        "bytes": 244
+      }
+    }
+  }
+}

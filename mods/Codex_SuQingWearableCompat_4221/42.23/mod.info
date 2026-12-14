@@ -1,0 +1,9 @@
+name=蘇清容器升级：针剂盒与新增衣物兼容 [B42.23.0]
+id=Codex_SuQingWearableCompat_4221
+author=Local compatibility
+modversion=1.0.4
+require=SuQingContainerUpgrade_4221,ExSuQingBackpackSuperUpgrade_4221,HavenFall
+loadModAfter=SuQingContainerUpgrade_4221,TarkovCombatStims,CodexCBRTIndependent_4221,ExSuQingBackpackSuperUpgrade_4221,CodexNekomataEXCompat_4221,CodexNekomataEXUpgrade_4221,HavenFall
+description=B42.23.0 单人。配合超级升级 1.0.0-rc.3 / 1.0.0-rc.4，归来之地 20 款大背包可超级升级及还原。原生进阶前须先还原蘇清升级。含旧普通升级 1.0.0 桥接。 / B42.23.0 single-player. With Backpack EX 1.0.0-rc.3 / 1.0.0-rc.4, 20 HavenFall backpack variants support super upgrades and restoration. Restore SuQing upgrades before native tier crafting. Includes the legacy ordinary 1.0.0 bridge.
+versionMin=42.23.0
+versionMax=42.23.0

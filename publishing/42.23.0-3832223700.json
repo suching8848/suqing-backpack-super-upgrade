@@ -1,0 +1,19 @@
+{
+  "app_id": 108600,
+  "workshop_id": "3832223700",
+  "version": "1.0.0-rc.4+b42.23.0",
+  "workshop_manifest": "6056357532420924808",
+  "content_tree_sha256": "cf358b013a44df5d1252cbd30cf1ecee625b3e94363f5603f4a7beb716acb66e",
+  "mod_versions": {
+    "CodexNekomataEXCompat_4221": "1.0.3",
+    "CodexNekomataEXUpgrade_4221": "1.0.4",
+    "Codex_SuQingWearableCompat_4221": "1.0.4",
+    "ExSuQingBackpackSuperUpgrade_4221": "1.0.0-rc.4"
+  },
+  "content_bytes": 7410049,
+  "content_file_count": 73,
+  "verified_at_bjt": "2026-12-15 00:21:18",
+  "published_at_bjt": "2026-12-15 00:18:59",
+  "anonymous_download_matches": true,
+  "in_game_tested": false
+}

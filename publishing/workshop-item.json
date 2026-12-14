@@ -2,21 +2,21 @@
   "schema_version": 1,
   "app_id": 108600,
   "workshop_item_id": "3832223700",
-  "version": "1.0.0-rc.3",
+  "version": "1.0.0-rc.4+b42.23.0",
   "workshop_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3832223700",
   "title": "蘇清的背包超级升级模组 | SuQing's Backpack Super Upgrades",
   "visibility": "public",
   "visibility_value": 0,
   "mod_versions": {
-    "Codex_SuQingWearableCompat_4221": "1.0.3",
-    "CodexNekomataEXCompat_4221": "1.0.2",
-    "CodexNekomataEXUpgrade_4221": "1.0.3",
-    "ExSuQingBackpackSuperUpgrade_4221": "1.0.0-rc.3"
+    "CodexNekomataEXCompat_4221": "1.0.3",
+    "CodexNekomataEXUpgrade_4221": "1.0.4",
+    "Codex_SuQingWearableCompat_4221": "1.0.4",
+    "ExSuQingBackpackSuperUpgrade_4221": "1.0.0-rc.4"
   },
-  "verified_at_bjt": "2026-11-24T06:52:25.804879+08:00",
-  "content_tree_sha256": "ca7390994da770382605612f2cd3d7d27b5c0f159212b1749d2fc6f00fe878af",
-  "content_bytes": 3695880,
-  "content_file_count": 37,
+  "verified_at_bjt": "2026-12-15 00:21:18",
+  "content_tree_sha256": "cf358b013a44df5d1252cbd30cf1ecee625b3e94363f5603f4a7beb716acb66e",
+  "content_bytes": 7410049,
+  "content_file_count": 73,
   "tags": "Build 42,Items,Clothing/Armor,Balance,QOL",
   "actual_workshop_children": [],
   "actual_preview_bytes": 825121,
@@ -33,5 +33,15 @@
   "uploaded_verified_private": false,
   "public_query_verified": true,
   "public_workshop_updated_at_bjt": "2026-11-24T06:52:19+08:00",
-  "public_content_file_handle": "9065746346032194731"
+  "public_content_file_handle": "9065746346032194731",
+  "current_update_version": "1.0.0-rc.4+b42.23.0",
+  "current_publication": "publishing/42.23.0-3832223700.json",
+  "current_content_tree_sha256": "cf358b013a44df5d1252cbd30cf1ecee625b3e94363f5603f4a7beb716acb66e",
+  "current_mod_versions": {
+    "CodexNekomataEXCompat_4221": "1.0.3",
+    "CodexNekomataEXUpgrade_4221": "1.0.4",
+    "Codex_SuQingWearableCompat_4221": "1.0.4",
+    "ExSuQingBackpackSuperUpgrade_4221": "1.0.0-rc.4"
+  },
+  "workshop_updated_at_bjt": "2026-12-15 00:18:59"
 }

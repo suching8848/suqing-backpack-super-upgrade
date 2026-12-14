@@ -1,6 +1,22 @@
 # 蘇清的背包超级升级模组 / SuQing’s Backpack Super Upgrades Mod
 
-[中文](#中文) · [English](#english)
+[简体中文](#中文) · [English](#english)
+
+## B42.23.0 · 2026-12-15
+
+[3832223700 · 1.0.0-rc.4+b42.23.0](https://steamcommunity.com/sharedfiles/filedetails/?id=3832223700) · [SHA-256](publishing/42.23.0-3832223700.json)
+
+新增 42.23.0 分支，保留旧版分支与 Mod ID。保留 rc.4 背包识别和兼容修复。已离线检查版本选择、Lua 编译和配置，实机待验收。
+
+[分支文件清单](publishing/branches-42.23.0.json)列出工坊文件及校验值。完整安装包请使用上面的原工坊条目。部分资源和编译产物仅随工坊包分发。
+
+[3832223700 · 1.0.0-rc.4+b42.23.0](https://steamcommunity.com/sharedfiles/filedetails/?id=3832223700) · [SHA-256](publishing/42.23.0-3832223700.json)
+
+Adds a 42.23.0 branch with the existing Mod IDs and keeps previous builds. Includes the rc.4 backpack recognition and compatibility fixes.Version selection, Lua and configuration were checked offline. In-game checks are pending.
+
+The [branch manifest](publishing/branches-42.23.0.json) lists Workshop file hashes. Install the complete release from the original Workshop page linked above. Some assets and compiled files are distributed in the Workshop package only.
+
+---
 
 **1.0.0-rc.3 · Project Zomboid B42.21–42.22 · 单人候选版 / Single-player release candidate**
 
